@@ -111,13 +111,23 @@ cv:
           - Hanbat Jeong
           - Daisoon Kim
         publisher: Working Paper
-        releaseDate: 2026-08
+        releaseDate: 2026-12
         url: https://nahyeonbak-netizen.github.io/publications/
       
+      - title: Contamination, Bias, and Correction in Text-Based Measurement
+        authors:
+          - Nahyeon Bak
+          - Hanbat Jeong
+          - Daisoon Kim
+        publisher: R&R, International Journal of Research in Marketing
+        releaseDate: 2026-04
+        url: https://nahyeonbak-netizen.github.io/publications/
+        
       - title: Aggregate Fluctuations from Firm Comovement
         authors:
           - Nahyeon Bak
           - Daisoon Kim
+          - Chanheung Cho
         publisher: Journal of Monetary Economics
         releaseDate: 2027-01
         url: https://nahyeonbak-netizen.github.io/publications/
